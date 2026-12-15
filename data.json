@@ -30,6 +30,161 @@
       "name": "프로젝트",
       "projects": [
         {
+          "id": "new-project-righter-awards",
+          "title": "2026 MIDAS RIGHTER AWARDS",
+          "coverImage": "assets/0369aa992eedd763b68f.png",
+          "blocks": [
+            {
+              "type": "images",
+              "layout": "single",
+              "images": [
+                "assets/0369aa992eedd763b68f.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/f8c7674935f39df192da.png",
+                "assets/b887b6a0e01e688c7cc1.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/400fc0446c2ffce5f8c6.png",
+                "assets/606c4ea60595f9271202.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "single",
+              "images": [
+                "assets/80338209796f4ee8b648.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/ad0edec88d0fb5aaab22.png",
+                "assets/66f5a99e63899aa39cda.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/94b575713d91090d6426.png",
+                "assets/34dae1dc4f35a9a62d11.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/1d586d923a5166db8f69.png",
+                "assets/25c2ce1399e36b288877.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/5175fe3737709e6c8662.png",
+                "assets/56605f3dc40c10371cd7.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/27d5612c4da259e8a3dd.png",
+                "assets/205d7a8e83ce0f6132a8.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/bac13456eba9dde31e22.png",
+                "assets/8e4c7d7dd5e39d8c0876.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/6a9c267f3c8b13e66da3.png",
+                "assets/e03f7666439e27250140.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "grid",
+              "grid": "2",
+              "images": [
+                "assets/ea2e6dc2fe7737fef777.png",
+                "assets/7ba187ed00b94c34baff.png"
+              ]
+            },
+            {
+              "type": "images",
+              "layout": "single",
+              "images": [
+                "assets/29f88c265b86d199fdaf.png"
+              ]
+            }
+          ],
+          "summary": "마이다스아이티 글로벌 어워드 브랜딩 & 시상 디자인",
+          "tools": [
+            "figma",
+            "gpt"
+          ],
+          "overview": "프로젝트명\n마이다스아이티 글로벌 어워드 'MIDAS RIGHTER AWARDS' 브랜딩 & 시상 디자인 시스템\n\n해결한 과업\n① 어워드의 가치를 하나의 상징으로: '올바른 길 · 올바른 가치 · 탐색'을 나침반(결단력), 확산(영향력), 방위눈금(기준점)으로 풀어 스타라이트(Star-Right) 키비주얼로 통합했습니다.\n② 권위 있는 시상 톤 정립: 블랙 & 골드 메탈릭 컬러와 세리프 로고타입, 월계수 엠블럼으로 어워드의 격을 시각화했습니다.\n③ 채널별 규격 대응: 링크드인 업로드 배지(GIF/PNG), 수상자 SNS 프레임(1080×1080, 1080×1350, 1200×627, 600×350)을 각 채널에 맞게 제작했습니다.\n④ 수상자가 많아도 흔들리지 않는 운영: 이름·소속·부문만 교체하면 되는 PPT 템플릿을 1~5인 구성으로 만들어 제작 시간을 줄였습니다.\n⑤ 사진 톤 통일: 수상자마다 제각각인 프로필 사진을 AI 프롬프트로 보정해 일관된 프로필 룩을 확보했습니다.\n\n연출 의도\n길을 찾는 도구에 그치지 않고, 스스로 빛(Light)을 내며 올바른(Right) 기준을 세운 사람에게 주어지는 별 'Star-Right'를 중심으로 구성했습니다.",
+          "overviewRuns": [
+            {
+              "t": "프로젝트명",
+              "b": true
+            },
+            {
+              "t": "\n마이다스아이티 글로벌 어워드 'MIDAS RIGHTER AWARDS' 브랜딩 & 시상 디자인 시스템\n\n",
+              "b": false
+            },
+            {
+              "t": "해결한 과업",
+              "b": true
+            },
+            {
+              "t": "\n① 어워드의 가치를 하나의 상징으로: '올바른 길 · 올바른 가치 · 탐색'을 나침반(결단력), 확산(영향력), 방위눈금(기준점)으로 풀어 스타라이트(Star-Right) 키비주얼로 통합했습니다.\n② 권위 있는 시상 톤 정립: 블랙 & 골드 메탈릭 컬러와 세리프 로고타입, 월계수 엠블럼으로 어워드의 격을 시각화했습니다.\n③ 채널별 규격 대응: 링크드인 업로드 배지(GIF/PNG), 수상자 SNS 프레임(1080×1080, 1080×1350, 1200×627, 600×350)을 각 채널에 맞게 제작했습니다.\n④ 수상자가 많아도 흔들리지 않는 운영: 이름·소속·부문만 교체하면 되는 PPT 템플릿을 1~5인 구성으로 만들어 제작 시간을 줄였습니다.\n⑤ 사진 톤 통일: 수상자마다 제각각인 프로필 사진을 AI 프롬프트로 보정해 일관된 프로필 룩을 확보했습니다.\n\n",
+              "b": false
+            },
+            {
+              "t": "연출 의도",
+              "b": true
+            },
+            {
+              "t": "\n길을 찾는 도구에 그치지 않고, 스스로 빛(Light)을 내며 올바른(Right) 기준을 세운 사람에게 주어지는 별 'Star-Right'를 중심으로 구성했습니다.",
+              "b": false
+            }
+          ],
+          "overviewColor": "#f5f4f0",
+          "titleColor": "#f5f4f0",
+          "heroBg": "#0b0b0b",
+          "bgColor": "#0b0b0b",
+          "blockGap": 5
+        },
+        {
           "id": "new-project-mt9nq9yg",
           "title": "Quest Hub",
           "coverImage": "assets/6a12cbe265cdefe37f36.webm",
